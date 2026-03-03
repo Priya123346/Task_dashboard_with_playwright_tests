@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: task_dashboard_postgres
+    entrypoint: ["docker-entrypoint.sh", "postgres"]
+    environment:
+      POSTGRES_DB: task_dashboard
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5532:5432"
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - pg_data:/var/lib/postgresql/data
+
+volumes:
+  pg_data:
