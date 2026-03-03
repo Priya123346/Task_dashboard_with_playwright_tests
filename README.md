@@ -1,6 +1,6 @@
 # Task Dashboard (FastAPI + Next.js + PostgreSQL + Playwright)
 
-This project implements the assignment in `E2E_Assignment.md`:
+This project implements simple task dashboard:
 - Create users
 - Create tasks
 - Assign tasks to users
